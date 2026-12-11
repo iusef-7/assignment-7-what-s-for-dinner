@@ -1,0 +1,119 @@
+/*! Global */
+:root {
+  --MainColor: #FE4722;
+  --secondColor: #FFFBEB;
+}
+
+.bg-main {
+  background-color: var(--MainColor);
+}
+
+.text-main {
+  color: var(--MainColor);
+}
+
+body {
+  background-color: var(--secondColor);
+}
+
+.bg-lightGreen {
+  background-color: #DBFCE7;
+}
+
+.bg-lightBlue {
+  background-color: #DBEAFE;
+}
+
+.bg-lightOrange {
+  background-color: #FFD6A7;
+}
+
+.bg-lightYellow {
+  background-color: #FFFBEB;
+}
+
+/*!===============================================*/
+
+.top-section .icon {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  background-color: var(--MainColor);
+}
+
+.right-section .imag {
+  border: 1px solid var(--MainColor);
+  border-radius: 50%;
+}
+
+.image span.badge {
+  left: 7%;
+  top: 7%;
+}
+
+.image .content {
+  top: 90%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.nav-link {
+  color: #364153;
+}
+
+.nav-link:hover {
+  color: var(--MainColor);
+}
+
+.nav-underline .nav-link.active {
+  border-bottom: 1px solid var(--MainColor);
+  color: var(--MainColor);
+}
+
+span.number {
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background-color: var(--MainColor);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  font-size: 12px;
+  flex-shrink: 0;
+}
+
+span.inst-number {
+  color: white;
+  width: 40px;
+  height: 40px;
+  background-color: var(--MainColor);
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  flex-shrink: 0;
+}
+
+.commen {
+  background-color: #F9FAFB;
+  padding: 20px;
+  border-radius: 12px;
+}
+
+span.iconn {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background-color: var(--MainColor);
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+div.tips {
+  border-left: 3px solid var(--MainColor);
+}
